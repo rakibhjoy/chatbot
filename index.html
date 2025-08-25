@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom ChatGPT Agent</title>
+    <link rel="stylesheet" href="assets/CSS/css.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="header">
+            <h1>🤖 Custom AI Assistant</h1>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Hello! I'm your custom AI assistant. How can I help you today? 🚀
+            </div>
+        </div>
+        
+        <div class="message typing-indicator" id="typingIndicator">
+            <span class="typing-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </span>
+            <span style="margin-left: 10px;">AI is thinking...</span>
+        </div>
+        
+        <div class="input-container">
+            <form class="input-form" id="messageForm">
+                <textarea 
+                    class="message-input" 
+                    id="messageInput" 
+                    placeholder="Type your message here..." 
+                    rows="1"
+                    required
+                ></textarea>
+                <button type="submit" class="send-button" id="sendButton">Send</button>
+                <button type="button" class="clear-button" id="clearButton">Clear</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="assets/JS/js.js"></script>
+</body>
+</html>
